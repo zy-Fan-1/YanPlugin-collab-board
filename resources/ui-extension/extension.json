@@ -1,0 +1,10 @@
+{
+  "id": "collab-board",
+  "name": "协作总控",
+  "version": "1.0.0",
+  "description": "子代理与嵌套会话总控面板：一屏看分工、进度、当前动作与结果；支持展开分工详情、打开嵌套子会话和示例预览。",
+  "main": "index.js",
+  "styles": "index.css",
+  "order": 35,
+  "icon": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h3.5M10.5 12V6h6.5M10.5 12v6h6.5\"/></svg>"
+}

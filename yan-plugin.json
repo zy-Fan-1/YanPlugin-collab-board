@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "YanPlugin-collab-board",
+  "version": "1.0.0",
+  "name": "协作总控",
+  "description": "「协作总控」Yan 运行时 UI 扩展插件：实时流程图展示子代理与嵌套会话的分工、进度、状态与序号，支持拖拽调序、推理档位切换和中文显示名。",
+  "author": "zy-Fan-1",
+  "license": "MIT",
+  "platforms": ["win32", "darwin", "linux"],
+  "instructions": "instructions.md",
+  "skills": [
+    {
+      "id": "collab-board-panel",
+      "name": "协作总控面板",
+      "description": "安装、更新或打开本插件携带的「协作总控」Yan UI 扩展（collab-board）时使用。",
+      "path": "skills/collab-board-panel/SKILL.md"
+    }
+  ],
+  "resources": [
+    {
+      "id": "ui-extension-manifest",
+      "name": "协作总控 UI 扩展清单（extension.json）",
+      "path": "resources/ui-extension/extension.json"
+    },
+    {
+      "id": "ui-extension-script",
+      "name": "协作总控 UI 扩展入口（index.js）",
+      "path": "resources/ui-extension/index.js"
+    },
+    {
+      "id": "ui-extension-style",
+      "name": "协作总控 UI 扩展样式（index.css）",
+      "path": "resources/ui-extension/index.css"
+    }
+  ]
+}
