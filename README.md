@@ -11,6 +11,15 @@
 > **为什么插件里还需要一个安装技能？**  
 > Yan 原生插件 `schemaVersion 1` 的清单只支持 `instructions.md`、`skills`、`resources`、`mcpServers` 等字段，**没有直接挂载 UI 扩展的字段**。因此本仓库按官方格式把 UI 扩展文件放入 `resources/ui-extension/`，并附带技能 `skills/collab-board-panel/SKILL.md`：启用插件后让 Yan「安装/启动协作总控面板」，它会将三个扩展文件复制到 `YanData/ui-extensions/collab-board/` 并通过 `launch_ui_extension` 打开面板。插件包本身不修改 `app.asar`、不写入 `YanData/plugins`，也不依赖 MCP 或外部命令。
 
+## 界面预览
+
+| 子代理视图 | 嵌套会话视图 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/zy-Fan-1/YanPlugin-collab-board/main/docs/screenshots/subagent-view.png" alt="子代理视图：实时流程图与分工详情" width="480"> | <img src="https://raw.githubusercontent.com/zy-Fan-1/YanPlugin-collab-board/main/docs/screenshots/nested-sessions-view.png" alt="嵌套会话视图：拖拽调序与子会话详情" width="480"> |
+| 实时流程图、进度环与分工详情 | 拖拽调序、序号重排与子会话详情 |
+
+> 截图为面板内置的「示例预览」数据，非真实任务记录。
+
 ## 功能
 
 ### 实时流程图
@@ -85,6 +94,10 @@ YanPlugin-collab-board/
 ├─ instructions.md                 # 插件说明（启用插件后加载）
 ├─ README.md
 ├─ LICENSE
+├─ docs/
+│  └─ screenshots/
+│     ├─ subagent-view.png         # 子代理视图预览（示例数据）
+│     └─ nested-sessions-view.png  # 嵌套会话视图预览（示例数据）
 ├─ skills/
 │  └─ collab-board-panel/
 │     └─ SKILL.md                  # 安装/更新/启动面板的执行技能
